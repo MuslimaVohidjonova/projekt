@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Доска настроения{% endblock %}
+
+{% block content %}
+<section class="card">
+  <h1>Доска настроения</h1>
+
+  <div class="controls-row">
+    <input type="text" id="noteInput" placeholder="Напиши мысль, цитату или план..." />
+    <button type="button" id="addNoteBtn" class="btn btn-sm">+ Заметка</button>
+
+  </div>
+
+  <div class="controls-row">
+    <input type="url" id="imgUrlInput" placeholder="Вставь ссылку на картинку (https://...)" />
+    <button type="button" id="addImgBtn" class="btn btn-sm">+ Картинка</button>
+
+    <button type="button" id="sendToDiaryBtn" class="btn btn-sm">💌 В дневник</button>
+    <button type="button" id="clearBoardBtn" class="btn btn-secondary btn-sm">Очистить холст</button>
+  </div>
+
+  <div id="canvas" class="canvas" aria-label="Интерактивный холст доски настроения"></div>
+</section>
+{% endblock %}
